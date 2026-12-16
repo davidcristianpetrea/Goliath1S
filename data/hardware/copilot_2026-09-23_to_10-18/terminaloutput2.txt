@@ -1,0 +1,48 @@
+--- Terminal on COM4 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+# imu=online,address=0x68,gyro_bias_dps=[-3.707,-2.271,-4.353]
+# Alpha 1S characterization firmware; no CMD 0x02 during telemetry
+# keep robot tethered; CSV commands are targets, not measured angles
+s# mode=stand; commanded factory standing pose
+l# mode=limp; power off or mechanically support robot
+a# auto_test_started; six leg pitch joints, offsets -3,+3,0 deg
+# keep both legs and torso supported; type l to abort
+# auto_step id=8 target_deg=57 offset_deg=-3
+# auto_position id=8 target_deg=57 actual_deg=57 error_deg=0 relocked=1
+# auto_step id=8 target_deg=63 offset_deg=3
+# auto_position id=8 target_deg=63 actual_deg=62 error_deg=-1 relocked=1
+# auto_step id=8 target_deg=60 offset_deg=0
+# auto_position id=8 target_deg=60 actual_deg=60 error_deg=0 relocked=1
+# auto_step id=9 target_deg=72 offset_deg=-3
+# auto_position id=9 target_deg=72 actual_deg=72 error_deg=0 relocked=1
+# auto_step id=9 target_deg=78 offset_deg=3
+# auto_position id=9 target_deg=78 actual_deg=77 error_deg=-1 relocked=1
+# auto_step id=9 target_deg=75 offset_deg=0
+# auto_position id=9 target_deg=75 actual_deg=75 error_deg=0 relocked=1
+# auto_step id=10 target_deg=106 offset_deg=-3
+# auto_position id=10 target_deg=106 actual_deg=106 error_deg=0 relocked=1
+# auto_step id=10 target_deg=112 offset_deg=3
+# auto_position id=10 target_deg=112 actual_deg=112 error_deg=0 relocked=1
+# auto_step id=10 target_deg=109 offset_deg=0
+# auto_position id=10 target_deg=109 actual_deg=109 error_deg=0 relocked=1
+# auto_step id=13 target_deg=117 offset_deg=-3
+# auto_position id=13 target_deg=117 actual_deg=117 error_deg=0 relocked=1
+# auto_step id=13 target_deg=123 offset_deg=3
+# auto_position id=13 target_deg=123 actual_deg=122 error_deg=-1 relocked=1
+# auto_step id=13 target_deg=120 offset_deg=0
+# auto_position id=13 target_deg=120 actual_deg=120 error_deg=0 relocked=1
+# auto_step id=14 target_deg=102 offset_deg=-3
+# auto_position id=14 target_deg=102 actual_deg=102 error_deg=0 relocked=1
+# auto_step id=14 target_deg=108 offset_deg=3
+# auto_position id=14 target_deg=108 actual_deg=107 error_deg=-1 relocked=1
+# auto_step id=14 target_deg=105 offset_deg=0
+# auto_position id=14 target_deg=105 actual_deg=105 error_deg=0 relocked=1
+# auto_step id=15 target_deg=67 offset_deg=-3
+# auto_position id=15 target_deg=67 actual_deg=67 error_deg=0 relocked=1
+# auto_step id=15 target_deg=73 offset_deg=3
+# auto_position id=15 target_deg=73 actual_deg=72 error_deg=-1 relocked=1
+# auto_step id=15 target_deg=70 offset_deg=0
+# auto_position id=15 target_deg=70 actual_deg=70 error_deg=0 relocked=1
+# auto_test_complete; robot remains supported/limp

@@ -1,0 +1,322 @@
+# Verbatim owner paste from Antigravity conversation AG10 (38b463d5), step 2053, 2026-11-28T10:07:31Z UTC.
+# Firmware: V5.1 (40 ms interp); extracted unmodified except chat wrapper tags removed.
+
+PS C:\Users\dvdga> C:\Users\dvdga\.platformio\penv\Scripts\pio.exe device monitor -d C:\Users\dvdga\Desktop\Goliath1S\firmware\goliath1s_esp32 -b 115200
+--- Terminal on COM4 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+e[OK] MPU-6050 @ 0x68 (44 Hz DLPF)
+[CAL] Calibrating gyro bias + level tare (keep robot still ~0.5 s)...
+[CAL] Done (100 samples). Tare offsets: roll=-0.65 deg, pitch=-0.54 deg
+
+========= GOLIATH 1S (V5.1 <1ms DRAM PURE-RL 20 Hz + 40ms BUS) =========
+  'l' -> Limp / Unlock all 16 servos immediately
+  't' -> Strike and hold Factory T-Pose
+  'm' -> Smooth 20 Hz bus-sweep self-test (verifies 40ms interp & ack=16/16)
+  'i' -> Print live FLU IMU roll/pitch/gyro + check guide
+  'z' -> Zero/Tare MPU-6050 gyro & level attitude
+  'c' -> Guided 16-joint +10 deg SIM_TO_SERVO_SIGN check
+  's' -> Active Pure-RL Standing Balance + Push Recovery (69->128->64->16 DRAM)
+  'g' -> Active Pure-RL Walking Mode at standstill (69->128->64->16 DRAM)
+  'w'/'b'/'a'/'d'/'q'/'e'/'x' -> Walk cmds: Fwd/Back/Left/Right/TurnL/TurnR/Stop
+  'v' or 'u' -> Toggle 5 Hz CSV telemetry (dt_ms,inf_ms,tx_ms,ack,mode,r,p,dmax,cmd)
+============================================================================
+
+[MODE] FACTORY T-POSE
+[  2263][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[CAL] Calibrating gyro bias + level tare (keep robot still ~0.5 s)...
+[CAL] Done (100 samples). Tare offsets: roll=+4.01 deg, pitch=+0.02 deg
+[IMU] roll= -0.00 deg (Tilt RIGHT down -> +roll) | pitch= -0.03 deg (Tilt CHEST fwd -> +pitch) | gyro=(+0.00, -0.00, +0.00) rad/s
+[ 16351][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error 263
+[IMU] roll=+14.05 deg (Tilt RIGHT down -> +roll) | pitch= -1.80 deg (Tilt CHEST fwd -> +pitch) | gyro=(-0.00, +0.00, -0.01) rad/s
+[ 24301][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24706][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24878][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24885][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24892][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24899][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24907][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24914][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24921][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24928][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24936][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24990][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 24998][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25005][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25012][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25019][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25026][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25034][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25041][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25048][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25055][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25063][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25070][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25077][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25084][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25091][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25098][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25106][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25113][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25120][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25127][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25135][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25142][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25149][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25156][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25163][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25170][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25178][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25185][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25192][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25199][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25207][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25214][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25221][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25228][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25235][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25242][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25250][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25257][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25264][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25271][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25279][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25286][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25293][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25300][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25307][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25314][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25322][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25329][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25336][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25343][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25351][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 25358][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 26696][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error 263
+[ 26703][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 26711][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[ 26718][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[IMU] roll=-12.13 deg (Tilt RIGHT down -> +roll) | pitch= +1.96 deg (Tilt CHEST fwd -> +pitch) | gyro=(-0.00, -0.01, -0.00) rad/s
+[BUS-TEST] Running 4.0s smooth 20 Hz bus-sweep self-test...
+[BUS-TEST] t=0.0s dt=50.3ms tx=24.5ms ack=16/16
+[BUS-TEST] t=0.2s dt=50.0ms tx=24.5ms ack=16/16
+[BUS-TEST] t=0.4s dt=50.0ms tx=24.6ms ack=16/16
+[BUS-TEST] t=0.6s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=0.8s dt=50.5ms tx=24.6ms ack=16/16
+[BUS-TEST] t=1.0s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=1.2s dt=50.4ms tx=24.6ms ack=16/16
+[BUS-TEST] t=1.4s dt=50.0ms tx=24.5ms ack=16/16
+[BUS-TEST] t=1.6s dt=50.4ms tx=24.6ms ack=16/16
+[BUS-TEST] t=1.8s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=2.0s dt=50.4ms tx=24.4ms ack=16/16
+[BUS-TEST] t=2.2s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=2.4s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=2.6s dt=50.0ms tx=24.5ms ack=16/16
+[BUS-TEST] t=2.8s dt=50.4ms tx=24.4ms ack=16/16
+[BUS-TEST] t=3.0s dt=50.4ms tx=24.5ms ack=16/16
+[BUS-TEST] t=3.2s dt=50.0ms tx=24.5ms ack=16/16
+[BUS-TEST] t=3.4s dt=50.1ms tx=24.5ms ack=16/16
+[BUS-TEST] t=3.6s dt=50.0ms tx=24.5ms ack=16/16
+[BUS-TEST] t=3.8s dt=50.4ms tx=24.4ms ack=16/16
+[BUS-TEST] Done! Holding base stance (press 's' stand, 'g' walk, or 'l' limp).
+[MODE] Ramping -> ACTIVE PURE-RL STANDING (V5 69->128->64->16 DRAM)
+[OK] ACTIVE PURE-RL STANDING ENGAGED
+[MODE] FACTORY T-POSE
+[TELEM] ON (dt_ms,inf_ms,tx_ms,ack,mode,roll,pitch,dmax,vx,vy,wz)
+CSV,50.05,0.93,24.58,16,1,-0.29,-0.37,4.0,0.00,0.00,0.00
+CSV,50.17,0.93,24.58,16,1,-0.29,-0.36,4.0,0.00,0.00,0.00
+CSV,50.21,0.93,24.58,16,1,-0.32,-0.35,4.0,0.00,0.00,0.00
+CSV,50.33,0.93,24.58,16,1,-0.29,-0.35,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.58,16,1,-0.31,-0.35,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,1,-0.30,-0.34,4.0,0.00,0.00,0.00
+CSV,50.08,0.93,24.53,16,1,-0.31,-0.33,4.0,0.00,0.00,0.00
+CSV,50.08,0.93,24.53,16,1,-0.30,-0.35,4.0,0.00,0.00,0.00
+CSV,50.24,0.93,24.62,16,1,-0.30,-0.36,4.0,0.00,0.00,0.00
+[MODE] Ramping -> ACTIVE PURE-RL STANDING (V5 69->128->64->16 DRAM)
+CSV,50.05,0.93,24.45,16,2,-0.38,-0.29,4.0,0.00,0.00,0.00
+CSV,50.22,0.93,24.44,16,2,-0.06,-0.44,4.0,0.00,0.00,0.00
+CSV,50.30,0.93,24.44,16,2,+0.14,-0.98,4.0,0.00,0.00,0.00
+[OK] ACTIVE PURE-RL STANDING ENGAGED
+CSV,50.01,0.93,24.64,16,3,+0.15,-0.45,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.59,16,3,-0.06,-4.06,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.17,-2.35,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,+0.19,-0.22,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.62,16,3,-0.52,-3.90,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.45,-0.20,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,+0.14,-1.63,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,3,+0.07,-5.21,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-0.43,-0.42,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.55,-2.41,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.61,16,3,-0.36,-2.40,4.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.55,16,3,-0.18,+0.06,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.63,16,3,-0.47,-4.48,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,-0.69,-1.43,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-0.20,+0.70,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.28,-4.23,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.60,16,3,-0.27,-0.01,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,+0.16,-2.43,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.36,-3.67,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,-0.69,+0.55,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,3,-0.65,-4.99,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-0.63,-1.45,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.60,16,3,-0.28,+1.43,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-0.24,-4.73,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,-0.27,+0.49,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,+0.17,-5.51,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,-0.67,-2.66,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,3,-0.12,-4.80,5.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.60,16,3,-1.54,-1.62,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-1.04,-2.23,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,-1.11,-4.51,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.63,16,3,-0.73,+1.17,5.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.57,16,3,-1.40,-5.82,7.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-1.83,+1.00,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.60,16,3,-1.10,-7.48,8.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-1.33,-2.68,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-1.13,-3.77,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.62,16,3,-0.59,-1.52,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.56,16,3,-0.55,-1.18,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.58,16,3,-0.55,-1.04,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.66,16,3,-0.53,-0.38,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.67,16,3,-0.50,-0.50,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-0.60,-0.61,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.62,16,3,-0.57,-0.15,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.72,-0.27,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.49,16,3,-0.70,-0.52,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.65,16,3,-0.64,-0.05,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.67,16,3,-0.69,-0.28,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-0.74,-0.68,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,-0.66,-0.14,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.69,-0.46,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.57,16,3,-0.76,-2.12,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.65,16,3,-0.61,-1.56,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-0.59,-3.59,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.22,-3.01,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,3,-0.11,-1.47,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.69,16,3,-0.38,-4.33,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.33,-1.59,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.58,16,3,+0.09,-1.75,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.58,16,3,-0.28,-5.18,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.56,-0.01,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.68,16,3,-0.27,-5.47,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,-1.08,-1.63,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-0.02,-2.83,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,-1.44,-5.14,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,3,-1.53,+0.24,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-2.06,-4.27,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.67,16,3,-8.99,-1.10,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.68,16,3,-0.81,-5.80,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,3,-2.50,+0.95,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,3,-1.79,-5.64,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,3,-1.41,+1.08,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-1.16,-6.12,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-2.47,+2.32,3.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.68,16,3,-1.68,-5.84,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,3,-0.99,-1.76,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.63,16,3,-1.44,-0.26,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.49,16,3,-1.15,-4.43,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,3,-1.04,-1.09,3.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,3,-0.60,-2.27,4.0,0.00,0.00,0.00
+[TELEM] OFF
+[MODE] FACTORY T-POSE
+[MODE] Ramping -> ACTIVE PURE-RL WALKING (V5 69->128->64->16 DRAM, cmd=0,0,0)
+[OK] ACTIVE PURE-RL WALKING ENGAGED (press w/b/a/d/q/e or x)
+[MODE] FACTORY T-POSE
+[TELEM] ON (dt_ms,inf_ms,tx_ms,ack,mode,roll,pitch,dmax,vx,vy,wz)
+CSV,50.50,0.93,24.65,16,1,+1.44,+1.86,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.65,16,1,+1.44,+1.64,4.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.65,16,1,+1.72,+1.79,4.0,0.00,0.00,0.00
+CSV,50.17,0.93,24.63,16,1,+1.32,+1.53,4.0,0.00,0.00,0.00
+CSV,50.21,0.93,24.63,16,1,+1.49,+1.58,4.0,0.00,0.00,0.00
+CSV,50.22,0.93,24.63,16,1,+1.40,+2.06,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,1,+1.46,+1.81,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,1,+1.45,+1.95,4.0,0.00,0.00,0.00
+CSV,50.07,0.93,24.54,16,1,+1.44,+1.92,4.0,0.00,0.00,0.00
+CSV,50.10,0.93,24.54,16,1,+1.49,+1.91,4.0,0.00,0.00,0.00
+[MODE] Ramping -> ACTIVE PURE-RL WALKING (V5 69->128->64->16 DRAM, cmd=0,0,0)
+CSV,50.12,0.93,24.51,16,4,+1.42,+1.93,4.0,0.00,0.00,0.00
+CSV,50.17,0.93,24.57,16,4,+1.26,+1.52,4.0,0.00,0.00,0.00
+CSV,50.08,0.93,24.43,16,4,+1.43,+1.31,4.0,0.00,0.00,0.00
+[OK] ACTIVE PURE-RL WALKING ENGAGED (press w/b/a/d/q/e or x)
+CSV,50.20,0.96,24.52,16,5,+1.59,+1.79,2.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,5,+2.12,+0.37,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.61,16,5,+1.56,-0.66,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,5,-0.66,-1.85,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.63,16,5,-0.82,-1.00,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.58,16,5,-0.73,-3.31,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.51,16,5,-0.39,-2.92,5.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.52,16,5,-0.40,-0.39,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,5,-0.64,-4.13,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,5,-0.42,-1.76,5.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.63,16,5,+0.28,+0.66,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.57,16,5,-0.22,-4.45,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,5,-0.25,-0.88,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.59,16,5,+0.29,+0.01,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.60,16,5,-0.46,-4.66,6.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,5,-0.85,+2.51,4.0,0.00,0.00,0.00
+CSV,50.00,0.93,24.62,16,5,+0.31,-3.37,8.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.57,16,5,-0.45,-2.11,5.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.50,16,5,+2.04,+0.82,7.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.66,16,5,-0.13,+0.56,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.59,16,5,+0.93,+0.79,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.53,16,5,+1.04,+0.28,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.54,16,5,+1.16,+0.26,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.63,16,5,+1.12,+0.16,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.57,16,5,+1.10,+0.09,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.65,16,5,+1.14,-0.29,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.59,16,5,+1.06,-0.09,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.52,16,5,+0.71,-1.05,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.61,16,5,-0.09,-1.43,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.62,16,5,-0.65,-1.83,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.55,16,5,-0.69,-1.79,4.0,0.00,0.00,0.00
+CSV,50.01,0.93,24.64,16,5,-0.61,-1.75,4.0,0.00,0.00,0.00
+[CMD] Walk Forward (+0.12 m/s)
+CSV,50.01,0.93,24.59,16,5,-0.71,-2.34,4.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.53,16,5,-0.96,-1.52,35.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.60,16,5,-10.06,-8.07,36.0,0.12,0.00,0.00
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+CSV,50.01,0.99,24.54,16,5,+4.05,-4.74,31.0,0.12,0.00,0.00
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+[CMD] Walk Forward (+0.12 m/s)
+CSV,50.01,0.96,24.50,16,5,+4.44,-16.84,39.0,0.12,0.00,0.00
+[CMD] Walk Forward (+0.12 m/s)
+CSV,50.01,0.95,24.61,16,5,+1.98,-6.37,21.0,0.12,0.00,0.00
+[141982][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+CSV,50.00,0.96,24.63,16,5,-5.77,-5.47,39.0,0.12,0.00,0.00
+CSV,50.00,0.95,24.57,16,5,-5.97,-9.33,24.0,0.12,0.00,0.00
+[142277][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[142284][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+CSV,50.01,0.96,24.63,16,5,+5.05,-11.31,38.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.58,16,5,+6.80,-16.52,32.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.52,16,5,+0.97,-11.16,31.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.57,16,5,-6.24,-8.12,39.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.61,16,5,-0.62,-6.20,26.0,0.12,0.00,0.00
+[143277][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+CSV,50.01,0.96,24.55,16,5,+7.16,-4.30,39.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.53,16,5,+1.15,-4.90,23.0,0.12,0.00,0.00
+CSV,50.01,0.95,24.69,16,5,-5.57,-6.04,38.0,0.12,0.00,0.00
+[143927][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+CSV,50.01,0.96,24.55,16,5,-5.07,-7.05,29.0,0.12,0.00,0.00
+[MODE] FACTORY T-POSE
+CSV,63.39,0.95,26.30,14,1,+3.19,-3.83,35.0,0.12,0.00,0.00
+CSV,50.01,0.95,26.30,14,1,-2.24,-1.44,35.0,0.12,0.00,0.00
+[144497][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[145530][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error 263
+CSV,1041.45,0.95,24.53,16,1,-5.02,-2.68,35.0,0.12,0.00,0.00
+CSV,50.00,0.95,24.53,16,1,-2.68,-1.75,35.0,0.12,0.00,0.00
+CSV,50.00,0.95,24.53,16,1,-1.45,-0.79,35.0,0.12,0.00,0.00
+CSV,50.23,0.95,24.69,16,1,-1.00,-0.53,35.0,0.12,0.00,0.00
+CSV,50.40,0.95,24.69,16,1,-0.68,-0.50,35.0,0.12,0.00,0.00
+CSV,50.48,0.95,24.69,16,1,-0.56,-0.58,35.0,0.12,0.00,0.00
+CSV,50.09,0.95,24.51,16,1,-0.49,-0.60,35.0,0.12,0.00,0.00
+[TELEM] OFF
+
+he still sways like a fish on land and is stiff, not like the cool well-made robots you see online. if i hold him still (i held him still a bit about halfway both after s and g) he kinda stops swaying a lot but when i let go of him he starts swaying like crazy.

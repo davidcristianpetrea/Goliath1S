@@ -1,0 +1,134 @@
+# Verbatim owner paste from Antigravity conversation AG10 (38b463d5), step 1831, 2026-11-27T22:40:06Z UTC.
+# Firmware: V5.0 (60 ms interp); extracted unmodified except chat wrapper tags removed.
+
+at m it moved ok (not super smooth but quickly and it moved right)
+PS C:\Users\dvdga> C:\Users\dvdga\.platformio\penv\Scripts\pio.exe device monitor -d C:\Users\dvdga\Desktop\Goliath1S\firmware\goliath1s_esp32 -b 115200
+--- Terminal on COM4 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+[OK] MPU-6050 @ 0x68 (44 Hz DLPF)
+[CAL] Calibrating gyro bias + level tare (keep robot still ~0.5 s)...
+[CAL] Done (100 samples). Tare offsets: roll=+4.04 deg, pitch=-1.81 deg
+
+=========== GOLIATH 1S (V5 <1ms DRAM PURE-RL 20.0 Hz FIRMWARE) ===========
+  'l' -> Limp / Unlock all 16 servos immediately
+  't' -> Strike and hold Factory T-Pose
+  'm' -> Smooth 20 Hz bus-sweep self-test (verifies 60ms interp & ack/16)
+  'i' -> Print live FLU IMU roll/pitch/gyro + check guide
+  'z' -> Zero/Tare MPU-6050 gyro & level attitude
+  'c' -> Guided 16-joint +10 deg SIM_TO_SERVO_SIGN check
+  's' -> Active Pure-RL Standing Balance + Push Recovery (69->128->64->16 DRAM)
+  'g' -> Active Pure-RL Walking Mode at standstill (69->128->64->16 DRAM)
+  'w'/'b'/'a'/'d'/'q'/'e'/'x' -> Walk cmds: Fwd/Back/Left/Right/TurnL/TurnR/Stop
+  'v' or 'u' -> Toggle 5 Hz CSV telemetry (dt_ms,inf_ms,tx_ms,ack,mode,r,p,dmax,cmd)
+============================================================================
+
+[MODE] FACTORY T-POSE
+[CAL] Calibrating gyro bias + level tare (keep robot still ~0.5 s)...
+[CAL] Done (100 samples). Tare offsets: roll=+3.92 deg, pitch=-2.52 deg
+[MODE] LIMP (servos unlocked)
+[IMU] roll= +0.84 deg (+ = right down) | pitch=+14.06 deg (+ = lean fwd) | gyro=(-0.01, +0.02, -0.01) rad/s
+[IMU] roll= -0.81 deg (+ = right down) | pitch=-16.71 deg (+ = lean fwd) | gyro=(-0.00, -0.00, -0.00) rad/s
+[MODE] FACTORY T-POSE
+[BUS-TEST] Running 4.0s smooth 20 Hz bus-sweep self-test...
+[BUS-TEST] t=0.0s dt=50.3ms tx=24.5ms ack=16/16
+[BUS-TEST] t=0.2s dt=50.0ms tx=29.0ms ack=9/16
+[BUS-TEST] t=0.4s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=0.6s dt=50.2ms tx=29.6ms ack=8/16
+[BUS-TEST] t=0.8s dt=50.2ms tx=29.6ms ack=8/16
+[BUS-TEST] t=1.0s dt=50.2ms tx=29.7ms ack=8/16
+[BUS-TEST] t=1.2s dt=50.2ms tx=29.6ms ack=8/16
+[BUS-TEST] t=1.4s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=1.6s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=1.8s dt=50.0ms tx=29.7ms ack=8/16
+[BUS-TEST] t=2.0s dt=50.2ms tx=29.6ms ack=8/16
+[BUS-TEST] t=2.2s dt=50.1ms tx=29.6ms ack=8/16
+[BUS-TEST] t=2.4s dt=50.0ms tx=29.7ms ack=8/16
+[BUS-TEST] t=2.6s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=2.8s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=3.0s dt=50.0ms tx=29.7ms ack=8/16
+[BUS-TEST] t=3.2s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=3.4s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=3.6s dt=50.0ms tx=29.6ms ack=8/16
+[BUS-TEST] t=3.8s dt=50.2ms tx=29.6ms ack=8/16
+[BUS-TEST] Done! Holding base stance (press 's' stand, 'g' walk, or 'l' limp).
+[MODE] FACTORY T-POSE
+[CAL] Calibrating gyro bias + level tare (keep robot still ~0.5 s)...
+[CAL] Done (100 samples). Tare offsets: roll=+3.73 deg, pitch=-2.59 deg
+[TELEM] ON (dt_ms,inf_ms,tx_ms,ack,mode,roll,pitch,dmax,vx,vy,wz)
+CSV,50.01,0.00,24.47,16,1,+0.01,+0.01,0.0,0.00,0.00,0.00
+CSV,50.21,0.00,24.47,16,1,-0.02,+0.00,0.0,0.00,0.00,0.00
+CSV,50.30,0.00,24.47,16,1,-0.01,-0.01,0.0,0.00,0.00,0.00
+CSV,50.44,0.00,24.47,16,1,-0.00,-0.01,0.0,0.00,0.00,0.00
+CSV,50.48,0.00,24.47,16,1,+0.00,-0.03,0.0,0.00,0.00,0.00
+CSV,50.49,0.00,24.47,16,1,+0.01,-0.03,0.0,0.00,0.00,0.00
+CSV,50.01,0.00,24.47,16,1,+0.01,-0.01,0.0,0.00,0.00,0.00
+CSV,50.00,0.00,24.47,16,1,+0.01,-0.00,0.0,0.00,0.00,0.00
+CSV,50.09,0.00,24.47,16,1,+0.00,-0.00,0.0,0.00,0.00,0.00
+CSV,50.23,0.00,24.47,16,1,+0.00,+0.00,0.0,0.00,0.00,0.00
+CSV,50.33,0.00,24.47,16,1,-0.02,+0.01,0.0,0.00,0.00,0.00
+CSV,50.01,0.00,24.47,16,1,-0.01,+0.01,0.0,0.00,0.00,0.00
+CSV,50.01,0.00,24.47,16,1,-0.03,+0.00,0.0,0.00,0.00,0.00
+CSV,50.22,0.00,24.47,16,1,+0.00,+0.01,0.0,0.00,0.00,0.00
+CSV,50.29,0.00,24.47,16,1,-0.03,+0.00,0.0,0.00,0.00,0.00
+CSV,50.38,0.00,24.47,16,1,-0.04,+0.01,0.0,0.00,0.00,0.00
+CSV,50.45,0.00,24.47,16,1,-0.00,-0.00,0.0,0.00,0.00,0.00
+[MODE] Ramping -> ACTIVE PURE-RL STANDING (V5 69->128->64->16 DRAM)
+CSV,50.01,0.00,24.47,16,2,-0.02,-0.01,0.0,0.00,0.00,0.00
+CSV,50.12,0.00,24.47,8,2,+0.00,+0.12,0.0,0.00,0.00,0.00
+CSV,50.00,0.00,24.47,7,2,+0.34,+0.20,0.0,0.00,0.00,0.00
+[OK] ACTIVE PURE-RL STANDING ENGAGED
+CSV,50.01,0.00,24.47,7,3,+0.72,-0.98,0.0,0.00,0.00,0.00
+CSV,50.00,0.94,30.94,6,3,+0.07,-0.87,8.0,0.00,0.00,0.00
+CSV,50.01,0.95,30.94,6,3,+1.14,-6.24,15.0,0.00,0.00,0.00
+CSV,50.00,0.95,30.95,6,3,-2.26,-6.26,10.0,0.00,0.00,0.00
+[MODE] LIMP (servos unlocked)
+CSV,65.53,0.96,28.32,0,0,-10.58,-9.43,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-8.86,-41.96,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-8.07,-40.11,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,0,0,+0.26,-45.79,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,0,0,-81.69,-55.91,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-63.38,-55.85,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-117.24,-59.74,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-55.66,-64.59,8.0,0.00,0.00,0.00
+[ 96982][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+CSV,50.01,0.96,28.32,0,0,-27.24,-66.63,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-8.92,-66.61,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,0,0,-4.37,-62.08,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,-0.33,-58.79,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,+5.74,-60.64,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,0,+4.44,-58.40,8.0,0.00,0.00,0.00
+[MODE] FACTORY T-POSE
+CSV,54.68,0.96,28.32,0,1,+4.02,-58.52,8.0,0.00,0.00,0.00
+CSV,50.29,0.96,28.32,0,1,+3.15,-46.96,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,0,1,+3.61,-29.01,8.0,0.00,0.00,0.00
+CSV,50.20,0.96,28.32,16,1,+2.05,-10.16,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,16,1,+1.11,-4.15,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.22,+8.26,8.0,0.00,0.00,0.00
+CSV,50.17,0.96,28.32,16,1,+0.70,+2.98,8.0,0.00,0.00,0.00
+CSV,50.29,0.96,28.32,16,1,+0.63,+3.37,8.0,0.00,0.00,0.00
+CSV,50.42,0.96,28.32,16,1,+0.59,+3.14,8.0,0.00,0.00,0.00
+CSV,50.47,0.96,28.32,16,1,+0.64,+2.44,8.0,0.00,0.00,0.00
+CSV,50.49,0.96,28.32,16,1,+0.67,+2.43,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.64,+2.63,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,16,1,+0.65,+2.64,8.0,0.00,0.00,0.00
+CSV,50.18,0.96,28.32,16,1,+0.69,+2.52,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.67,+2.42,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.66,+2.50,8.0,0.00,0.00,0.00
+CSV,50.37,0.96,28.32,16,1,+0.65,+2.57,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.66,+2.54,8.0,0.00,0.00,0.00
+CSV,50.07,0.96,28.32,16,1,+0.65,+2.49,8.0,0.00,0.00,0.00
+CSV,50.22,0.96,28.32,16,1,+0.66,+2.45,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.65,+2.49,8.0,0.00,0.00,0.00
+CSV,50.18,0.96,28.32,16,1,+0.66,+2.53,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.65,+2.51,8.0,0.00,0.00,0.00
+CSV,50.21,0.96,28.32,16,1,+0.64,+2.48,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.64,+2.46,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.65,+2.49,8.0,0.00,0.00,0.00
+CSV,50.17,0.96,28.32,16,1,+0.67,+2.50,8.0,0.00,0.00,0.00
+CSV,50.01,0.96,28.32,16,1,+0.62,+2.49,8.0,0.00,0.00,0.00
+CSV,50.21,0.96,28.32,16,1,+0.67,+2.49,8.0,0.00,0.00,0.00
+CSV,50.00,0.96,28.32,16,1,+0.66,+2.48,8.0,0.00,0.00,0.00
+
+also upload everything to my goliath1s repo and make it public (if you can if not i will) (delete what's already in the repo) and make the repo look nice
