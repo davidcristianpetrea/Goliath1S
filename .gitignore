@@ -11,23 +11,27 @@ firmware/goliath1s_esp32/.pio/
 
 # Training Logs & TensorBoard Runs
 *.log
-checkpoints/*/runs/
-checkpoints/*/model_latest*.pt
-checkpoints/*/*backup*.pt
+legacy/rl_v5/checkpoints/*/runs/
+legacy/rl_v5/checkpoints/*/model_latest*.pt
+legacy/rl_v5/checkpoints/*/*backup*.pt
 
 # Legacy V1-V4 Checkpoints & Eval Clutter (keep clean V5/V5.1 release artifacts)
-checkpoints/standing/
-checkpoints/walking/
-checkpoints/unified/
-eval_results/standing_eval*.json
-eval_results/walking_eval.json
-eval_results/stand_*.gif
-eval_results/walk_*.gif
-eval_results/v2_*
-eval_results/v3_*
-eval_results/v4_*
+legacy/rl_v5/checkpoints/standing/
+legacy/rl_v5/checkpoints/walking/
+legacy/rl_v5/checkpoints/unified/
+legacy/rl_v5/eval_results/standing_eval*.json
+legacy/rl_v5/eval_results/walking_eval.json
+legacy/rl_v5/eval_results/stand_*.gif
+legacy/rl_v5/eval_results/walk_*.gif
+legacy/rl_v5/eval_results/v2_*
+legacy/rl_v5/eval_results/v3_*
+legacy/rl_v5/eval_results/v4_*
 
 # OS / Editor
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Simulation / tuning scratch output
+sim_out/
+config/tuned_*.json.bak

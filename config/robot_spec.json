@@ -7,15 +7,25 @@
   "action_lpf_alpha": 0.0,
   "stand_action_lpf": 0.15,
   "stand_imu_dz_deg": 0.0,
-  "stand_gyro_lpf": 0.20,
+  "stand_gyro_lpf": 0.2,
   "walk_action_lpf": 0.15,
   "walk_imu_dz_deg": 0.0,
-  "walk_gyro_lpf": 0.20,
+  "walk_gyro_lpf": 0.2,
   "nominal_torso_z_m": 0.2711,
   "foot_rest_z_m": 0.01749,
-  "q_nom_upright": [0.0, 1.0, 0.0, 0.0],
+  "q_nom_upright": [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
   "imu_frame": "FLU (+X=forward/-Y_world, +Y=left/+X_world, +Z=up/+Z_world)",
-  "imu_site_quat": [0.0, 0.707107, 0.707107, 0.0],
+  "imu_site_quat": [
+    0.0,
+    0.707107,
+    0.707107,
+    0.0
+  ],
   "joints": [
     {
       "action_idx": 0,
@@ -39,10 +49,10 @@
       "factory_stand_deg": 60,
       "factory_tpose_deg": 60,
       "sim_to_servo_sign": 1,
-      "safe_deg_min": 25,
+      "safe_deg_min": 9,
       "safe_deg_max": 165,
       "nominal_qpos": -0.15,
-      "stand_action_scale": 0.40,
+      "stand_action_scale": 0.4,
       "walk_action_scale": 0.55
     },
     {
@@ -53,9 +63,9 @@
       "factory_stand_deg": 75,
       "factory_tpose_deg": 75,
       "sim_to_servo_sign": -1,
-      "safe_deg_min": 15,
-      "safe_deg_max": 165,
-      "nominal_qpos": 0.30,
+      "safe_deg_min": 3,
+      "safe_deg_max": 172,
+      "nominal_qpos": 0.3,
       "stand_action_scale": 0.45,
       "walk_action_scale": 0.65
     },
@@ -68,7 +78,7 @@
       "factory_tpose_deg": 109,
       "sim_to_servo_sign": -1,
       "safe_deg_min": 25,
-      "safe_deg_max": 170,
+      "safe_deg_max": 177,
       "nominal_qpos": -0.15,
       "stand_action_scale": 0.35,
       "walk_action_scale": 0.45
@@ -110,9 +120,9 @@
       "factory_tpose_deg": 120,
       "sim_to_servo_sign": -1,
       "safe_deg_min": 15,
-      "safe_deg_max": 155,
+      "safe_deg_max": 171,
       "nominal_qpos": -0.15,
-      "stand_action_scale": 0.40,
+      "stand_action_scale": 0.4,
       "walk_action_scale": 0.55
     },
     {
@@ -123,9 +133,9 @@
       "factory_stand_deg": 105,
       "factory_tpose_deg": 105,
       "sim_to_servo_sign": 1,
-      "safe_deg_min": 15,
-      "safe_deg_max": 165,
-      "nominal_qpos": 0.30,
+      "safe_deg_min": 8,
+      "safe_deg_max": 171,
+      "nominal_qpos": 0.3,
       "stand_action_scale": 0.45,
       "walk_action_scale": 0.65
     },
@@ -137,7 +147,7 @@
       "factory_stand_deg": 70,
       "factory_tpose_deg": 70,
       "sim_to_servo_sign": 1,
-      "safe_deg_min": 15,
+      "safe_deg_min": 10,
       "safe_deg_max": 155,
       "nominal_qpos": -0.15,
       "stand_action_scale": 0.35,
@@ -183,7 +193,7 @@
       "safe_deg_max": 165,
       "nominal_qpos": 0.06,
       "stand_action_scale": 0.45,
-      "walk_action_scale": 0.40
+      "walk_action_scale": 0.4
     },
     {
       "action_idx": 12,
@@ -225,7 +235,7 @@
       "safe_deg_max": 165,
       "nominal_qpos": 0.06,
       "stand_action_scale": 0.45,
-      "walk_action_scale": 0.40
+      "walk_action_scale": 0.4
     },
     {
       "action_idx": 15,
@@ -241,5 +251,6 @@
       "stand_action_scale": 0.35,
       "walk_action_scale": 0.35
     }
-  ]
+  ],
+  "safe_limits_note": "Leg limits = union of the V5 safe range and the envelope used by the factory UBTech actions (mechanically proven), clipped to 3..177 deg."
 }

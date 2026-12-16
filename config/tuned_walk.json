@@ -1,0 +1,23 @@
+{
+  "score": -158.12895584421787,
+  "falls": 0,
+  "params": {
+    "gait_period": 0.693762561933799,
+    "gait_dsp": 0.44999999999999996,
+    "gait_lift": 0.005034887418345347,
+    "gait_sway": 0.0098265435999151,
+    "gait_sway_phase": 0.10731146735787549,
+    "gait_crouch": 0.008,
+    "gait_torso_pitch": -0.030808764214269042,
+    "stand_width": 0.016,
+    "walk_kd_pitch": 0.05938569393589429,
+    "walk_kd_roll": 0.0004561420161864954,
+    "walk_kd_hip_roll": 0.029562221870474498,
+    "walk_kp_pitch": 0.0,
+    "walk_kp_roll": 0.2556178775430651,
+    "turn_radius": 0.01,
+    "gait_arm_swing": 4.591321114424703,
+    "walk_x": -0.008478873241036864
+  },
+  "base": {}
+}
